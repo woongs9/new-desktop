@@ -1,5 +1,5 @@
 {
-  "version": "1.0.37",
+  "version": "1.0.38",
   "mainExecutable": "hicarcom_desktop.exe",
   "baseUrl": "https://raw.githubusercontent.com/woongs9/new-desktop/refs/heads/main/update/",
   "files": [
@@ -10,8 +10,8 @@
     },
     {
       "path": "data/app.so",
-      "size": 16286600,
-      "sha256": "e71a6016a3e4fcbf12ea16369b11fce35ed2b68720e45d15516d7bcc1565f512"
+      "size": 16532360,
+      "sha256": "5203258a9d8ef3a7ca959c7123f6a390377dbf4835d87a6ebe27d436742113a8"
     },
     {
       "path": "data/flutter_assets/AssetManifest.bin",
@@ -250,13 +250,13 @@
     },
     {
       "path": "data/flutter_assets/packages/font_awesome_flutter/lib/fonts/Font-Awesome-7-Free-Regular-400.otf",
-      "size": 3408,
-      "sha256": "5d9cc3a167b88badff13885819215d282adc5141c3fcb4a3dda52f00837b6113"
+      "size": 3572,
+      "sha256": "d4069cfb597f0e38e28e062f8f9a35f4ba124cbe2740c75356d6b3dc298a0434"
     },
     {
       "path": "data/flutter_assets/packages/font_awesome_flutter/lib/fonts/Font-Awesome-7-Free-Solid-900.otf",
-      "size": 7488,
-      "sha256": "2851eac8b67d908673f695a6eb0625632ca1099fcbd88f86c414307c06caa2de"
+      "size": 7676,
+      "sha256": "11082338bf5e4ede32e7ab6c08103804da659ac0921bfb34a76e2706f6b231e5"
     },
     {
       "path": "data/flutter_assets/packages/syncfusion_flutter_datagrid/assets/font/FilterIcon.ttf",
