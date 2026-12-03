@@ -1,5 +1,5 @@
 {
-  "version": "1.0.40",
+  "version": "1.0.41",
   "mainExecutable": "hicarcom_desktop.exe",
   "baseUrl": "https://raw.githubusercontent.com/woongs9/new-desktop/refs/heads/main/update/",
   "files": [
@@ -10,8 +10,8 @@
     },
     {
       "path": "data/app.so",
-      "size": 16548744,
-      "sha256": "66a95f2978f1e4da03d2f6eff7b45bf66b9e56076b31d2369956f7145e149edc"
+      "size": 16434056,
+      "sha256": "726e53031dd3fc6cf6714bf3eb07e9105bd85f08861f93a53f5da2a3f784fadf"
     },
     {
       "path": "data/flutter_assets/AssetManifest.bin",
